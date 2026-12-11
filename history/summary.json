@@ -12,8 +12,8 @@
     "uptimeYear": "97.19%",
     "time": 1561,
     "timeDay": 1942,
-    "timeWeek": 1872,
-    "timeMonth": 1886,
+    "timeWeek": 1884,
+    "timeMonth": 1892,
     "timeYear": 1572,
     "dailyMinutesDown": {
       "2026-06-01": 344,
@@ -82,16 +82,16 @@
     "url": "https://dmarcx.com",
     "icon": "https://icons.duckduckgo.com/ip3/dmarcx.com.ico",
     "slug": "dmarc-x",
-    "status": "down",
-    "uptime": "97.51%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.93%",
-    "uptimeYear": "86.00%",
+    "status": "up",
+    "uptime": "97.48%",
+    "uptimeDay": "43.50%",
+    "uptimeWeek": "91.93%",
+    "uptimeMonth": "97.07%",
+    "uptimeYear": "85.84%",
     "time": 1606,
-    "timeDay": 1309,
-    "timeWeek": 1489,
-    "timeMonth": 1645,
+    "timeDay": 1494,
+    "timeWeek": 1501,
+    "timeMonth": 1647,
     "timeYear": 1606,
     "dailyMinutesDown": {
       "2026-07-11": 190,
@@ -190,7 +190,8 @@
       "2026-11-04": 1440,
       "2026-11-03": 1208,
       "2026-11-28": 468,
-      "2026-12-10": 0
+      "2026-12-11": 663,
+      "2026-12-10": 150
     }
   }
 ]
