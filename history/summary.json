@@ -84,10 +84,10 @@
     "slug": "dmarc-x",
     "status": "down",
     "uptime": "97.49%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "91.93%",
-    "uptimeMonth": "97.07%",
-    "uptimeYear": "85.88%",
+    "uptimeDay": "96.85%",
+    "uptimeWeek": "91.48%",
+    "uptimeMonth": "96.97%",
+    "uptimeYear": "85.87%",
     "time": 1607,
     "timeDay": 1608,
     "timeWeek": 1552,
@@ -191,7 +191,7 @@
       "2026-11-28": 468,
       "2026-12-11": 663,
       "2026-12-10": 150,
-      "2026-12-13": 0
+      "2026-12-13": 45
     }
   }
 ]
