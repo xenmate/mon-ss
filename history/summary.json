@@ -11,7 +11,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.19%",
     "time": 1569,
-    "timeDay": 1807,
+    "timeDay": 1940,
     "timeWeek": 1878,
     "timeMonth": 1920,
     "timeYear": 1582,
@@ -84,12 +84,12 @@
     "slug": "dmarc-x",
     "status": "down",
     "uptime": "97.39%",
-    "uptimeDay": "51.72%",
+    "uptimeDay": "48.04%",
     "uptimeWeek": "87.36%",
-    "uptimeMonth": "87.02%",
-    "uptimeYear": "85.20%",
+    "uptimeMonth": "86.90%",
+    "uptimeYear": "85.19%",
     "time": 1602,
-    "timeDay": 1623,
+    "timeDay": 1615,
     "timeWeek": 1496,
     "timeMonth": 1544,
     "timeYear": 1602,
@@ -193,7 +193,7 @@
       "2026-12-19": 118,
       "2026-12-24": 432,
       "2026-12-25": 717,
-      "2026-12-26": 58
+      "2026-12-26": 114
     }
   }
 ]
